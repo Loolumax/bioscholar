@@ -1,0 +1,48 @@
+{
+  "name": "bioscholar",
+  "version": "0.1.0",
+  "description": "AI学习助手 - 面向结构生物学/生物信息学的科研助手",
+  "author": "zjk",
+  "skills": [
+    {
+      "name": "literature-fetcher",
+      "description": "获取和解析文献（PDF/URL/网页）",
+      "commands": ["/fetch", "/parse-paper"]
+    },
+    {
+      "name": "method-comparator",
+      "description": "比较不同论文的实验方法参数",
+      "commands": ["/compare-methods", "/extract-params", "/analyze-params"]
+    },
+    {
+      "name": "knowledge-bridge",
+      "description": "中英双语知识管理",
+      "commands": ["/search-knowledge", "/build-framework"]
+    },
+    {
+      "name": "experiment-advisor",
+      "description": "实验设计与优化建议",
+      "commands": ["/design-experiment", "/optimize-params"]
+    }
+  ],
+  "dependencies": {
+    "required": [
+      "anthropic>=0.18.0",
+      "pymupdf>=1.23.0",
+      "chromadb>=0.4.0",
+      "requests>=2.31.0",
+      "beautifulsoup4>=4.12.0"
+    ],
+    "optional": [
+      "arxiv>=2.0.0",
+      "pdfplumber>=0.10.0",
+      "matplotlib>=3.7.0",
+      "pandas>=2.0.0"
+    ]
+  },
+  "llm": {
+    "provider": "anthropic",
+    "model": "claude-sonnet-4-5-20250929",
+    "api_key_env": "ANTHROPIC_API_KEY"
+  }
+}
